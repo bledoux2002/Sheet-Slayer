@@ -1,6 +1,7 @@
 {
 	"_meta": {
 		"internalCopies": [
+			"class",
 			"subclass",
 			"subclassFeature"
 		]
@@ -1072,6 +1073,23 @@
 			"subclassTitle": "Druid Subclass",
 			"hasFluff": true,
 			"hasFluffImages": true
+		},
+		{
+			"name": "Druid",
+			"source": "WoW",
+			"page": 23,
+			"reskinOf": [
+				"Druid|XPHB"
+			],
+			"_copy": {
+				"name": "Druid",
+				"source": "XPHB"
+			},
+			"includeSubclassesFrom": [
+				"Druid|XPHB"
+			],
+			"hasFluff": true,
+			"hasFluffImages": true
 		}
 	],
 	"subclass": [
@@ -1963,6 +1981,51 @@
 				"Full of Stars|Druid|XPHB|Stars|XPHB|14"
 			],
 			"hasFluffImages": true
+		},
+		{
+			"name": "Circle of the Land",
+			"shortName": "Land",
+			"source": "WoW",
+			"className": "Druid",
+			"classSource": "WoW",
+			"page": 25,
+			"_copy": {
+				"name": "Circle of the Land",
+				"source": "XPHB",
+				"shortName": "Land",
+				"className": "Druid",
+				"classSource": "XPHB"
+			}
+		},
+		{
+			"name": "Circle of the Moon",
+			"shortName": "Moon",
+			"source": "WoW",
+			"className": "Druid",
+			"classSource": "WoW",
+			"page": 25,
+			"_copy": {
+				"name": "Circle of the Moon",
+				"source": "XPHB",
+				"shortName": "Moon",
+				"className": "Druid",
+				"classSource": "XPHB"
+			}
+		},
+		{
+			"name": "Circle of the Stars",
+			"shortName": "Stars",
+			"source": "WoW",
+			"className": "Druid",
+			"classSource": "WoW",
+			"page": 23,
+			"_copy": {
+				"name": "Circle of the Stars",
+				"source": "XPHB",
+				"shortName": "Stars",
+				"className": "Druid",
+				"classSource": "XPHB"
+			}
 		}
 	],
 	"classFeature": [
@@ -2691,7 +2754,7 @@
 			"classSource": "XPHB",
 			"level": 8,
 			"entries": [
-				"You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+				"You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
 			]
 		},
 		{
@@ -2717,7 +2780,7 @@
 			"classSource": "XPHB",
 			"level": 12,
 			"entries": [
-				"You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+				"You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
 			]
 		},
 		{
@@ -2775,7 +2838,7 @@
 			"classSource": "XPHB",
 			"level": 16,
 			"entries": [
-				"You gain the {@feat Ability Score Improvement|XPHB} Feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+				"You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
 			]
 		},
 		{

@@ -1324,7 +1324,7 @@
 											"name": "Goals",
 											"id": "071",
 											"entries": [
-												"Rudolph wants to identify the root cause of Spontaneous Echo Malfunction, a phenomenon that causes echo units to suddenly glitch and become irreparably corrupted. In his singleminded pursuit of his research, he has committed countless atrocities\u2014and he will surely commit more."
+												"Rudolph wants to identify the root cause of Spontaneous Echo Malfunction, a phenomenon that causes echo units to suddenly glitch and become irreparably corrupted. In his single-minded pursuit of his research, he has committed countless atrocities\u2014and he will surely commit more."
 											]
 										},
 										{
@@ -1468,7 +1468,7 @@
 											"name": "Doors",
 											"id": "07e",
 											"entries": [
-												"The elevator doors that connect {@area areas S1|081|x} and {@area S2|089|x} are unpowered metal doors that can be forced open as usual. The gilded elevator doors to the north of area S2 are electromagnetically sealed and can't be forced open; see area S2 for more details.",
+												"The elevator doors that connect {@area areas S1|081|x} and {@area S2|089|x} are unpowered metal doors that can be forced open as usual. The gilded elevator doors to the north of area S2 are electromagnetically sealed and can't be forced open; see {@area area S2|089|x} for more details.",
 												"The doors to the offices in {@area area S3|090|x} are metal and unlocked."
 											]
 										},
@@ -3256,6 +3256,12 @@
 											"entries": [
 												"This room is used to store echo units afflicted with the Spontaneous Echo Malfunction virus. When the characters first arrive here, the cryopods are drawing insufficient power.",
 												{
+													"type": "insetReadaloud",
+													"entries": [
+														"All around this frigid basement room are glass-lidded pods, like sarcophagi, connected to complex machines. Some of the pods are ajar or broken, their occupants missing; some contain a humanlike entity in frozen slumber. Behind you is a dark elevator box. A robotic voice repeats a warning over speakers mounted near the room's ceiling: \"Elevator offline. Cryopod power level critical. Manual reset required at cryogenerator mainframe.\""
+													]
+												},
+												{
 													"type": "entries",
 													"name": "Cryopods",
 													"id": "0bc",
@@ -3474,6 +3480,17 @@
 													"entries": [
 														"A monitor on the mainframe's terminal mirrors the power-distribution information on the monitor in the hallway just outside this chamber (see {@area area D2|0be|x}). The mainframe's controls are intuitive enough that a character can easily deduce how to divert power from one part of the sublevel (such as the cryopods) to another (such as the elevator).",
 														"The monitor clearly shows the current power levels and the expected power levels after committing the user's change. Once the party has designated their desired power redistribution, they must reset the mainframe for the change to take effect. The mainframe monitor displays instructions for how to do this. Show the players Handout 3: Reset Instructions.",
+														{
+															"type": "image",
+															"href": {
+																"type": "internal",
+																"path": "book/PL/029-04-006.reset-instructions-handout.webp"
+															},
+															"width": 1701,
+															"height": 1207,
+															"title": "Handout 3: Reset Instructions",
+															"credit": "Trystan Falcone"
+														},
 														"Once the Manual Safety Lever is turned, prompt your players to roll for Initiative. From this moment on, every second will count. The following happens in quick succession:",
 														{
 															"type": "list",
@@ -3482,7 +3499,7 @@
 																{
 																	"type": "item",
 																	"name": "Frozen Lever",
-																	"entry": "A character who turns the mainframe's Manual Safety Lever must succeed on a {@dc 15} Constitution saving throw or take 10 ({@dice 3d6}) Cold damage from gripping the subfreezing lever."
+																	"entry": "A character who turns the mainframe's Manual Safety Lever must succeed on a {@dc 15} Constitution saving throw or take 10 ({@damage 3d6}) Cold damage from gripping the subfreezing lever."
 																},
 																{
 																	"type": "item",
@@ -3492,7 +3509,7 @@
 																{
 																	"type": "item",
 																	"name": "Falling Icicles",
-																	"entry": "Immediately after creatures make their saving throws against the shaking room, each creature in the room is struck by {@dice 1d3} falling icicles. Each icicle has a +4 attack bonus and makes a melee attack roll against the creature struck, dealing 5 ({@dice 1d10}) Piercing damage on a hit."
+																	"entry": "Immediately after creatures make their saving throws against the shaking room, each creature in the room is struck by {@dice 1d3} falling icicles. Each icicle has a +4 attack bonus and makes a melee attack roll against the creature struck, dealing 5 ({@damage 1d10}) Piercing damage on a hit."
 																}
 															]
 														},
@@ -3975,7 +3992,7 @@
 														{
 															"type": "item",
 															"name": "Bryant Epsilon",
-															"entry": "Bryant is a quiet tech worker who has fuzzy memories of being a midlevel engineer at Mordenheim Kinetics."
+															"entry": "Bryant is a quiet tech worker who has fuzzy memories of being a mid-level engineer at Mordenheim Kinetics."
 														},
 														{
 															"type": "item",
@@ -4021,7 +4038,7 @@
 													"name": "Tone Effects",
 													"id": "0e6",
 													"entries": [
-														"While the tone blares, each creature that starts its turn in this room must succeed on a {@dc 13} Constitution saving throw or take 5 ({@dice 2d4}) Thunder damage. Echoes automatically fail the save. An echo that fails the save twice in a row has the {@condition Stunned|XPHB} condition until the start of its next turn, when it becomes a {@creature Shattered Echo|PL} (see the \"{@area Creature Database|110|x}\" section). Shattered echoes fight the nearest non-echo creature in sight."
+														"While the tone blares, each creature that starts its turn in this room must succeed on a {@dc 13} Constitution saving throw or take 5 ({@damage 2d4}) Thunder damage. Echoes automatically fail the save. An echo that fails the save twice in a row has the {@condition Stunned|XPHB} condition until the start of its next turn, when it becomes a {@creature Shattered Echo|PL} (see the \"{@area Creature Database|110|x}\" section). Shattered echoes fight the nearest non-echo creature in sight."
 													]
 												},
 												{
@@ -4131,7 +4148,7 @@
 														"This wide service elevator is empty except for a screen on the wall that reads \"Elevator disabled. Insert emergency lever to operate.\" In the floor near the screen is a four-inch-square rectangular socket."
 													]
 												},
-												"The elevator can't be operated until its missing lever is installed. A character who takes the {@action Search|XPHB} action to examine the socket and succeeds on a {@dc 10} Intelligence ({@skill Investigation|XPHB}) check sees that the socket is quite complex and requires a lever with a specific form factor. (Rudolph's arm is a suitable lever; see area N5.)"
+												"The elevator can't be operated until its missing lever is installed. A character who takes the {@action Search|XPHB} action to examine the socket and succeeds on a {@dc 10} Intelligence ({@skill Investigation|XPHB}) check sees that the socket is quite complex and requires a lever with a specific form factor. (Rudolph's arm is a suitable lever; see {@area area N5|0f3|x}.)"
 											]
 										},
 										{
@@ -4154,13 +4171,13 @@
 													"type": "insetReadaloud",
 													"id": "0f4",
 													"entries": [
-														"An array of ten-foot-tall booths line the walls of this long chamber. Each booth includes a chair. Above each chair, a metal helmetlike device is attached via cables to a complex computer terminal. Various personal effects are scattered about some of the booths. Wide double doors lead north, south, and east.",
+														"An array of ten-foot-tall booths line the walls of this long chamber. Each booth includes a chair. Above each chair, a metal helmet-like device is attached via cables to a complex computer terminal. Various personal effects are scattered about some of the booths. Wide double doors lead north, south, and east.",
 														"Four humanlike automatons and a fifth figure stand near the chamber's entryway and motion for you to take a seat. The fifth figure is a mechanical monstrosity, barely human except for the face of Director Rudolph von Aubrecker stretched across a skull-like appendage. Behind the director's face is a brain suspended in a jar of fluid."
 													]
 												},
 												"The doors to the east are jammed by rubble.",
 												"In this room, donors have their brains scanned using the machinery in the booths. The resulting neuroscan data is stored in a glass canister, which must be taken to {@area area N7|0fd|x} for processing and storage.",
-												"Director {@creature Rudolph von Aubrecker|PL} (see the \"{@area Creature Database|116|x}\" section; additional details about Rudolph's background are in the \"{@area Personnel Directory|06d|x}\" section) greets the characters as soon as they arrive. While he describes the neuroscan process to the party, his attendants, four {@creature Empty Echo|PL|Empty Echoes} (see the \"{@area Creature Database|10e|x}\" section), measure the characters' heads and attempt to escort the characters to the available booths. The attendants are programmed to force the characters into the booths, and each uses [Tooltip Not Found] to grapple or shove a character into place. The attendants don't try to deal damage to the characters.",
+												"Director {@creature Rudolph von Aubrecker|PL} (see the \"{@area Creature Database|116|x}\" section; additional details about Rudolph's background are in the \"{@area Personnel Directory|06d|x}\" section) greets the characters as soon as they arrive. While he describes the neuroscan process to the party, his attendants, four {@creature Empty Echo|PL|Empty Echoes} (see the \"{@area Creature Database|10e|x}\" section), measure the characters' heads and attempt to escort the characters to the available booths. The attendants are programmed to force the characters into the booths, and each uses {@variantrule Unarmed Strike|XPHB|Unarmed Strikes} to grapple or shove a character into place. The attendants don't try to deal damage to the characters.",
 												{
 													"type": "entries",
 													"name": "Rudolph's Arm/Elevator Lever",
@@ -4183,7 +4200,7 @@
 													"id": "0f7",
 													"entries": [
 														"A creature that starts its turn in a neuroscan booth must succeed on a {@dc 13} Dexterity saving throw or have the {@condition Grappled|XPHB} condition (escape {@dc 13}) from steel-reinforced straps that extend from the booth's underside and wrap around the creature. While Grappled in this way, the creature also has the {@condition Restrained|XPHB} condition.",
-														"At the end of its turn, a creature Grappled by a neuroscan booth makes a {@dc 15} Wisdom saving throw against the metal helmet that automatically lowers onto the creature's head. On a failed save, the creature takes 10 ({@dice 3d6}) Psychic damage as the helmet violently extracts a digital copy of the creature's mind. A creature that fails the save also experiences a random side effect from the neuroscan. Roll on or choose a result from the Neuroscan Side Effects table to determine the side effect.",
+														"At the end of its turn, a creature Grappled by a neuroscan booth makes a {@dc 15} Wisdom saving throw against the metal helmet that automatically lowers onto the creature's head. On a failed save, the creature takes 10 ({@damage 3d6}) Psychic damage as the helmet violently extracts a digital copy of the creature's mind. A creature that fails the save also experiences a random side effect from the neuroscan. Roll on or choose a result from the Neuroscan Side Effects table to determine the side effect.",
 														{
 															"type": "table",
 															"caption": "Neuroscan Side Effects",
@@ -4221,7 +4238,7 @@
 													"name": "Fighting Back",
 													"id": "0f8",
 													"entries": [
-														"If the characters fight Rudolph or any of this room's attendants, Rudolph panics and flees to {@area area N7|0fd|x}. As he passes through area N6, Rudolph corrupts the echoes in that area (see \"Corrupting the Echoes\" in {@area area N6|0fb|x})."
+														"If the characters fight Rudolph or any of this room's attendants, Rudolph panics and flees to {@area area N7|0fd|x}. As he passes through area N6, Rudolph corrupts the echoes in that area (see \"{@area Corrupting the Echoes|0fc|x}\" in {@area area N6|0fb|x})."
 													]
 												},
 												{
@@ -4295,7 +4312,7 @@
 													"id": "100",
 													"entries": [
 														"Each of the three power lines connected to the central database is a Large object with AC 14, Hit Points 40, and Immunity to Poison and Psychic damage.",
-														"Destroying a power line releases a shock wave in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on the power line. Each creature in that area makes a {@dc 15} Dexterity saving throw, taking 14 ({@dice 4d6}) Lightning damage on a failed save or half as much damage on a successful one.",
+														"Destroying a power line releases a shock wave in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on the power line. Each creature in that area makes a {@dc 15} Dexterity saving throw, taking 14 ({@damage 4d6}) Lightning damage on a failed save or half as much damage on a successful one.",
 														"If the characters damage the power lines, Rudolph screams for the party to stop. If two of the power lines are destroyed, Rudolph surrenders and tells the characters he'll do whatever they ask."
 													]
 												}
@@ -4924,7 +4941,7 @@
 												{
 													"type": "item",
 													"name": "Cartographers:",
-													"entry": "Clint Cearly, Diana Cearley"
+													"entry": "Clint Cearley, Diana Cearley"
 												},
 												{
 													"type": "item",

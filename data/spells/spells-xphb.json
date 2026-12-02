@@ -1445,6 +1445,9 @@
 			"conditionInflict": [
 				"incapacitated"
 			],
+			"savingThrow": [
+				"charisma"
+			],
 			"miscTags": [
 				"AAD"
 			]
@@ -2445,6 +2448,10 @@
 					]
 				}
 			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"savingThrow": [
 				"charisma"
 			],
@@ -3291,11 +3298,7 @@
 			},
 			"duration": [
 				{
-					"type": "timed",
-					"duration": {
-						"type": "minute",
-						"amount": 1
-					}
+					"type": "instant"
 				}
 			],
 			"meta": {
@@ -6466,10 +6469,7 @@
 				}
 			],
 			"range": {
-				"type": "point",
-				"distance": {
-					"type": "self"
-				}
+				"type": "special"
 			},
 			"components": {
 				"v": true,
@@ -7156,7 +7156,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 8
+						"amount": 8,
+						"upTo": true
 					}
 				}
 			],
@@ -8903,6 +8904,11 @@
 					]
 				}
 			],
+			"damageResist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
 			"conditionImmune": [
 				"prone"
 			],
@@ -9057,6 +9063,7 @@
 				"s": true,
 				"m": {
 					"text": "2 Copper Pieces, which the spell consumes",
+					"cost": 2,
 					"consume": true
 				}
 			},
@@ -10062,27 +10069,37 @@
 			],
 			"damageResist": [
 				"acid",
+				"bludgeoning",
 				"cold",
 				"fire",
 				"force",
 				"lightning",
 				"necrotic",
+				"piercing",
 				"poison",
 				"psychic",
 				"radiant",
+				"slashing",
 				"thunder"
 			],
 			"damageVulnerable": [
 				"acid",
+				"bludgeoning",
 				"cold",
 				"fire",
 				"force",
 				"lightning",
 				"necrotic",
+				"piercing",
 				"poison",
 				"psychic",
 				"radiant",
+				"slashing",
 				"thunder"
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
 			],
 			"affectsCreatureType": [
 				"aberration",
@@ -10504,7 +10521,7 @@
 				"You conjure a feast that appears on a surface in an unoccupied 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} next to you. The feast takes 1 hour to consume and disappears at the end of that time, and the beneficial effects don't set in until this hour is over. Up to twelve creatures can partake of the feast.",
 				"A creature that partakes gains several benefits, which last for 24 hours. The creature has {@variantrule Resistance|XPHB} to Poison damage, and it has {@variantrule Immunity|XPHB} to the {@condition Frightened|XPHB} and {@condition Poisoned|XPHB} conditions. Its {@variantrule Hit Points|XPHB|Hit Point} maximum also increases by {@dice 2d10}, and it gains the same number of {@variantrule Hit Points|XPHB}."
 			],
-			"damageImmune": [
+			"damageResist": [
 				"poison"
 			],
 			"conditionImmune": [
@@ -12453,6 +12470,10 @@
 					]
 				}
 			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
+			],
 			"savingThrow": [
 				"charisma"
 			],
@@ -13308,7 +13329,11 @@
 			},
 			"duration": [
 				{
-					"type": "instant"
+					"type": "timed",
+					"duration": {
+						"type": "round",
+						"amount": 1
+					}
 				}
 			],
 			"entries": [
@@ -15152,7 +15177,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "hour",
-						"amount": 1
+						"amount": 1,
+						"upTo": true
 					}
 				}
 			],
@@ -15683,6 +15709,10 @@
 			],
 			"entries": [
 				"Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have {@variantrule Disadvantage|XPHB} on attack rolls against the target. The target also can't be possessed by or gain the {@condition Charmed|XPHB} or {@condition Frightened|XPHB} conditions from them. If the target is already possessed, {@condition Charmed|XPHB}, or {@condition Frightened|XPHB} by such a creature, the target has {@variantrule Advantage|XPHB} on any new saving throw against the relevant effect."
+			],
+			"conditionImmune": [
+				"charmed",
+				"frightened"
 			],
 			"affectsCreatureType": [
 				"aberration",
@@ -17234,7 +17264,7 @@
 				}
 			],
 			"entries": [
-				"A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a {@dice d8}. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).",
+				"A Club or Quarterstaff you are holding is imbued with nature's power. For the duration, you can use your spellcasting ability instead of Strength for the attack and damage rolls of melee attacks using that weapon, and the weapon's damage die becomes a {@damage d8}. If the attack deals damage, it can be Force damage or the weapon's normal damage type (your choice).",
 				"The spell ends early if you cast it again or if you let go of the weapon."
 			],
 			"entriesHigherLevel": [
@@ -17733,7 +17763,7 @@
 			],
 			"entries": [
 				"You cast sorcerous energy at one creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes {@damage 1d8} damage of a type you choose: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder.",
-				"If you roll an 8 on a {@dice d8} for this spell, you can roll another {@dice d8}, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier."
+				"If you roll an 8 on a {@damage d8} for this spell, you can roll another {@damage d8}, and add it to the damage. When you cast this spell, the maximum number of these d8s you can add to the spell's damage equals your spellcasting ability modifier."
 			],
 			"entriesHigherLevel": [
 				{
@@ -20011,7 +20041,8 @@
 					"type": "timed",
 					"duration": {
 						"type": "minute",
-						"amount": 1
+						"amount": 1,
+						"upTo": true
 					}
 				}
 			],
@@ -21163,6 +21194,21 @@
 				"An {@condition Invisible|XPHB} wall of force springs into existence at a point you choose within range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can be free floating or resting on a solid surface. You can form it into a hemispherical dome or a globe with a radius of up to 10 feet, or you can shape a flat surface made up of ten 10-foot-by-10-foot panels. Each panel must be contiguous with another panel. In any form, the wall is 1/4 inch thick and lasts for the duration. If the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).",
 				"Nothing can physically pass through the wall. It is immune to all damage and can't be dispelled by {@spell Dispel Magic|XPHB}. A {@spell Disintegrate|XPHB} spell destroys the wall instantly, however. The wall also extends into the Ethereal Plane and blocks ethereal travel through the wall."
 			],
+			"damageImmune": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
+			],
 			"areaTags": [
 				"W"
 			]
@@ -21218,6 +21264,14 @@
 					]
 				}
 			],
+			"damageImmune": [
+				"cold",
+				"poison",
+				"psychic"
+			],
+			"damageVulnerable": [
+				"fire"
+			],
 			"damageInflict": [
 				"cold"
 			],
@@ -21272,6 +21326,10 @@
 				"If you create a span greater than 20 feet in length, you must halve the size of each panel to create supports. You can crudely shape the wall to create battlements and the like.",
 				"The wall is an object made of stone that can be damaged and thus breached. Each panel has AC 15 and 30 {@variantrule Hit Points|XPHB} per inch of thickness, and it has {@variantrule Immunity|XPHB} to Poison and Psychic damage. Reducing a panel to 0 {@variantrule Hit Points|XPHB} destroys it and might cause connected panels to collapse at the DM's discretion.",
 				"If you maintain your {@status Concentration|XPHB} on this spell for its full duration, the wall becomes permanent and can't be dispelled. Otherwise, the wall disappears when the spell ends."
+			],
+			"damageImmune": [
+				"poison",
+				"psychic"
 			],
 			"savingThrow": [
 				"dexterity"
@@ -21385,6 +21443,21 @@
 			"entries": [
 				"You touch another creature that is willing and create a mystic connection between you and the target until the spell ends. While the target is within 60 feet of you, it gains a +1 bonus to AC and saving throws, and it has {@variantrule Resistance|XPHB} to all damage. Also, each time it takes damage, you take the same amount of damage.",
 				"The spell ends if you drop to 0 {@variantrule Hit Points|XPHB} or if you and the target become separated by more than 60 feet. It also ends if the spell is cast again on either of the connected creatures."
+			],
+			"damageResist": [
+				"acid",
+				"bludgeoning",
+				"cold",
+				"fire",
+				"force",
+				"lightning",
+				"necrotic",
+				"piercing",
+				"poison",
+				"psychic",
+				"radiant",
+				"slashing",
+				"thunder"
 			],
 			"miscTags": [
 				"MAC",
@@ -21649,6 +21722,14 @@
 			"entries": [
 				"You and up to ten willing creatures of your choice within range assume gaseous forms for the duration, appearing as wisps of cloud. While in this cloud form, a target has a {@variantrule Fly Speed|XPHB} of 300 feet and can hover; it has {@variantrule Immunity|XPHB} to the {@condition Prone|XPHB} condition; and it has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage. The only actions a target can take in this form are the {@action Dash|XPHB} action or a {@action Magic|XPHB} action to begin reverting to its normal form. Reverting takes 1 minute, during which the target has the {@condition Stunned|XPHB} condition. Until the spell ends, the target can revert to cloud form, which also requires a {@action Magic|XPHB} action followed by a 1-minute transformation.",
 				"If a target is in cloud form and flying when the effect ends, the target descends 60 feet per round for 1 minute until it lands, which it does safely. If it can't land after 1 minute, it falls the remaining distance."
+			],
+			"damageResist": [
+				"bludgeoning",
+				"piercing",
+				"slashing"
+			],
+			"conditionImmune": [
+				"prone"
 			],
 			"conditionInflict": [
 				"stunned"
