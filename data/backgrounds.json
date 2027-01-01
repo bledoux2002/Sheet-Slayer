@@ -9647,6 +9647,11 @@
 					}
 				}
 			],
+			"feats": [
+				{
+					"magic initiate; wizard|xphb": true
+				}
+			],
 			"skillProficiencies": [
 				{
 					"perception": true,
@@ -18702,7 +18707,7 @@
 			],
 			"feats": [
 				{
-					"Skilled|xphb": true
+					"skilled|xphb": true
 				}
 			],
 			"skillProficiencies": [
